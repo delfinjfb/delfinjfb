@@ -45,7 +45,6 @@
 ### 🌐 **Let's Connect**  
 - [LinkedIn](https://linkedin.com/in/your-link)  
 - 📧 **Email:** delfinjfb@gmail.com  
-- 📱 **Phone:** +33 6 37 55 84 41  
 
 ---
 
